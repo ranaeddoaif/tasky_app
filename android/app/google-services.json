@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705703836555",
+    "project_id": "tasky-app-c22d2",
+    "storage_bucket": "tasky-app-c22d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705703836555:android:a66a41e70c0d294ecc8d8e",
+        "android_client_info": {
+          "package_name": "com.example.tasky_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAv95iHLRCEg9Y4ZMNP6y6BOPQA_KAET00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
